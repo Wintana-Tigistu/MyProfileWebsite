@@ -1,6 +1,9 @@
+
+
 * {
     box-sizing: border-box;
 }
+
 body {
     margin: 0;
     padding: 0;
@@ -9,65 +12,51 @@ body {
     color: #252525;
     line-height: 1.6;
 }
+
 h1, h2, h3 {
     color: #222222;
     line-height: 1.2;
 }
+
 p {
-    font-size: 16px;}
-nav {
-    background-color: #c9abab;
-    padding: 15px;
+    font-size: 16px;
 }
-nav ul {
-    list-style: none;
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 25px;
-    margin: 0;
-    padding: 0;
-}
-nav a {
-    color: rgb(9, 1, 1);
-    text-decoration: none;
-    font-weight: bold;
-    transition: color 0.3s ease;
-}
+
 img {
     max-width: 100%;
     height: auto;
     border-radius: 8px;
 }
+
 a:hover {
     color: #222222;
 }
-footer {
-    background-color: #222222;
-    color: white;
-    text-align: center;
-    padding: 20px;
-    margin-top: 40px;
-}
-header {
+
+
+
+.home-page header {
     background: linear-gradient(135deg, #252525, #51413f);
     color: white;
     text-align: center;
     padding: 50px 20px;
 }
-header h1 {
+
+.home-page header h1 {
     color: white;
     font-size: 48px;
     margin-bottom: 10px;
 }
-header p {
+
+.home-page header p {
     color: #eeeeee;
     font-size: 18px;
 }
-header figure {
+
+.home-page header figure {
     margin: 30px auto;
 }
-header figure img {
+
+.home-page header figure img {
     width: 200px;
     height: 200px;
     object-fit: cover;
@@ -75,22 +64,26 @@ header figure img {
     border: 5px solid #f15a38;
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
 }
-header figcaption {
+
+.home-page header figcaption {
     color: white;
     margin-top: 10px;
     font-weight: bold;
 }
-header nav {
+
+.home-page header nav {
     background-color: #333333;
     margin-top: 35px;
     padding: 20px;
     border-radius: 10px;
 }
-header nav h2 {
+
+.home-page header nav h2 {
     color: white;
     font-size: 20px;
 }
-header nav ul {
+
+.home-page header nav ul {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -100,25 +93,28 @@ header nav ul {
     padding: 0;
     margin: 15px 0 0;
 }
-header nav ul li a {
+
+.home-page header nav ul li a {
     color: white;
     text-decoration: none;
     font-weight: bold;
     transition: 0.3s;
 }
-header nav ul li a:hover {
+
+.home-page header nav ul li a:hover {
     color: #f15a38;
 }
-main {
+
+.home-page main {
     max-width: 1100px;
     margin: 40px auto;
     padding: 20px;
-
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 25px;
 }
-main section {
+
+.home-page main section {
     background-color: white;
     padding: 30px;
     border-radius: 12px;
@@ -126,32 +122,39 @@ main section {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
     transition: transform 0.3s, box-shadow 0.3s;
 }
-main section:hover {
+
+.home-page main section:hover {
     transform: translateY(-5px);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
-main section h2 {
+
+.home-page main section h2 {
     color: #e65335;
     border-bottom: 2px solid #eeeeee;
     padding-bottom: 10px;
 }
-main section ul {
+
+.home-page main section ul {
     padding-left: 25px;
 }
-main section li {
+
+.home-page main section li {
     margin-bottom: 10px;
 }
-main section a {
+
+.home-page main section a {
     display: inline-block;
     margin-top: 10px;
     color: #351914;
     font-weight: bold;
     text-decoration: none;
 }
-main section a:hover {
+
+.home-page main section a:hover {
     text-decoration: underline;
 }
-blockquote {
+
+.home-page blockquote {
     border-left: 5px solid #f15a38;
     padding: 15px 20px;
     margin: 20px 0;
@@ -159,34 +162,34 @@ blockquote {
     font-style: italic;
     font-size: 18px;
 }
-footer {
+
+.home-page footer {
     background-color: #222222;
     color: white;
     text-align: center;
     padding: 25px;
+    margin-top: 40px;
 }
-footer p {
+
+.home-page footer p {
     color: white;
 }
-footer a {
+
+.home-page footer a {
     color: #f15a38;
     text-decoration: none;
 }
 
-footer a:hover {
+.home-page footer a:hover {
     color: white;
 }
 
 
 
 
-/* =================================
-   ABOUT PAGE STYLING
-================================= */
-
-/* About page header */
 .about-page header {
     background: linear-gradient(135deg, #252525, #51413f);
+    color: white;
     text-align: center;
     padding: 40px 20px;
 }
@@ -200,7 +203,6 @@ footer a:hover {
     color: #eeeeee;
 }
 
-/* About page navigation */
 .about-page header nav {
     background-color: #333333;
     border-radius: 10px;
@@ -230,18 +232,15 @@ footer a:hover {
     color: #f15a38;
 }
 
-/* About page main layout */
 .about-page main {
     max-width: 1100px;
     margin: 40px auto;
     padding: 20px;
-
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 25px;
 }
 
-/* Individual sections */
 .about-page main section {
     background-color: white;
     padding: 30px;
@@ -251,12 +250,10 @@ footer a:hover {
     transition: transform 0.3s ease;
 }
 
-/* Hover effect */
 .about-page main section:hover {
     transform: translateY(-4px);
 }
 
-/* Section headings */
 .about-page main section h2 {
     color: #e65335;
     font-size: 24px;
@@ -265,13 +262,11 @@ footer a:hover {
     margin-top: 0;
 }
 
-/* Paragraphs */
 .about-page main section p {
     line-height: 1.8;
     color: #555555;
 }
 
-/* Interests list */
 .about-page main section ul {
     padding-left: 25px;
 }
@@ -281,7 +276,6 @@ footer a:hover {
     color: #555555;
 }
 
-/* Personal values */
 .about-page dl dt {
     color: #e65335;
     font-size: 17px;
@@ -294,9 +288,9 @@ footer a:hover {
     color: #555555;
 }
 
-/* Personal quotation */
 .about-page blockquote {
     background-color: #0e0b03;
+    color: white;
     border-left: 5px solid #f15a38;
     padding: 20px;
     font-style: italic;
@@ -304,7 +298,6 @@ footer a:hover {
     line-height: 1.7;
 }
 
-/* Highlight the quotation section */
 .about-page main section:nth-child(5) {
     background-color: #252525;
     color: white;
@@ -319,45 +312,20 @@ footer a:hover {
     color: #eeeeee;
 }
 
-/* HTML abbreviation */
 .about-page abbr {
     color: #e65335;
     font-weight: bold;
     cursor: help;
 }
 
-/* Date */
 .about-page time {
     color: #e65335;
     font-weight: bold;
 }
 
-/* Responsive layout */
-@media screen and (max-width: 768px) {
-
-    .about-page main {
-        grid-template-columns: 1fr;
-        margin: 20px auto;
-        padding: 15px;
-    }
-
-    .about-page header h1 {
-        font-size: 32px;
-    }
-
-    .about-page header nav ul {
-        flex-direction: column;
-        gap: 15px;
-    }
-}
-
-/* =================================
-   SKILLS AND EDUCATION PAGE
-================================= */
-
-/* Header */
 .skills-page header {
     background: linear-gradient(135deg, #252525, #51413f);
+    color: white;
     text-align: center;
     padding: 40px 20px;
 }
@@ -371,7 +339,6 @@ footer a:hover {
     color: #eeeeee;
 }
 
-/* Navigation */
 .skills-page header nav {
     background-color: #333333;
     padding: 20px;
@@ -400,23 +367,20 @@ footer a:hover {
     color: #f15a38;
 }
 
-/* Main content using Grid */
 .skills-page main {
     max-width: 1100px;
     margin: 40px auto;
     padding: 20px;
-
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 25px;
 }
 
-/* Sections */
 .skills-page main section {
     background-color: white;
     padding: 30px;
-    border-radius: 12px;
     border: 1px solid #e5e5e5;
+    border-radius: 12px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
     transition: transform 0.3s;
 }
@@ -425,17 +389,12 @@ footer a:hover {
     transform: translateY(-4px);
 }
 
-/* Section headings */
 .skills-page main section h2 {
     color: #e65335;
     font-size: 24px;
     border-bottom: 2px solid #eeeeee;
     padding-bottom: 10px;
 }
-
-/* =================================
-   TABLE STYLING
-================================= */
 
 .skills-page table {
     width: 100%;
@@ -444,7 +403,6 @@ footer a:hover {
     font-size: 14px;
 }
 
-/* Table headings and cells */
 .skills-page th,
 .skills-page td {
     border: 1px solid #dddddd;
@@ -452,13 +410,11 @@ footer a:hover {
     text-align: left;
 }
 
-/* Table heading */
 .skills-page th {
     background-color: #252525;
     color: white;
 }
 
-/* Alternating row colors */
 .skills-page tbody tr:nth-child(even) {
     background-color: #f5f3ee;
 }
@@ -467,16 +423,11 @@ footer a:hover {
     background-color: #fce5df;
 }
 
-/* Table caption */
 .skills-page caption {
     font-weight: bold;
     color: #e65335;
     padding: 10px;
 }
-
-/* =================================
-   PROGRESS AND METER
-================================= */
 
 .skills-page progress,
 .skills-page meter {
@@ -484,10 +435,6 @@ footer a:hover {
     height: 20px;
     margin: 10px 0;
 }
-
-/* =================================
-   DEFINITION LIST
-================================= */
 
 .skills-page dl dt {
     color: #e65335;
@@ -503,10 +450,6 @@ footer a:hover {
     line-height: 1.6;
 }
 
-/* =================================
-   EXPANDABLE CONTENT
-================================= */
-
 .skills-page details {
     background-color: #f5f3ee;
     border: 1px solid #dddddd;
@@ -515,21 +458,15 @@ footer a:hover {
     margin: 15px 0;
 }
 
-/* Summary title */
 .skills-page summary {
     color: #e65335;
     font-weight: bold;
     cursor: pointer;
 }
 
-/* Text inside details */
 .skills-page details p {
     margin-bottom: 0;
 }
-
-/* =================================
-   RESOURCE LINKS
-================================= */
 
 .skills-page section ul {
     padding-left: 20px;
@@ -549,81 +486,43 @@ footer a:hover {
     text-decoration: underline;
 }
 
-/* =================================
-   RESPONSIVE DESIGN
-================================= */
-
-@media screen and (max-width: 768px) {
-
-    .skills-page main {
-        grid-template-columns: 1fr;
-        padding: 15px;
-    }
-
-    .skills-page header h1 {
-        font-size: 30px;
-    }
-
-    .skills-page header nav ul {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    .skills-page table {
-        font-size: 12px;
-    }
-
-    .skills-page th,
-    .skills-page td {
-        padding: 8px;
-    }
-}
-
-
-/* =================================
-   PROJECTS PAGE
-================================= */
-
-/* Page header */
-body:has(main article) header {
+.projects-page header {
     background: linear-gradient(135deg, #252525, #51413f);
     color: white;
     text-align: center;
     padding: 45px 20px;
 }
 
-body:has(main article) header h1 {
+.projects-page header h1 {
     color: white;
     font-size: 40px;
     animation: projectFadeIn 1.2s ease;
 }
 
-body:has(main article) header p {
+.projects-page header p {
     color: #eeeeee;
     font-size: 18px;
 }
 
-/* Navigation */
-body:has(main article) nav {
-    background-color: #333;
+.projects-page nav {
+    background-color: #333333;
     padding: 18px;
     margin-top: 25px;
     border-radius: 8px;
 }
 
-body:has(main article) nav a {
+.projects-page nav a {
     color: white;
     text-decoration: none;
     font-weight: bold;
     transition: color 0.3s ease;
 }
 
-body:has(main article) nav a:hover {
+.projects-page nav a:hover {
     color: #f15a38;
 }
 
-/* Main content */
-body:has(main article) main {
+.projects-page main {
     max-width: 1100px;
     margin: 40px auto;
     padding: 20px;
@@ -632,8 +531,7 @@ body:has(main article) main {
     gap: 25px;
 }
 
-/* Main sections */
-body:has(main article) main section {
+.projects-page main section {
     background-color: white;
     padding: 30px;
     border: 1px solid #e5e5e5;
@@ -642,15 +540,14 @@ body:has(main article) main section {
     animation: projectSlideUp 0.9s ease;
 }
 
-body:has(main article) main section h2 {
+.projects-page main section h2 {
     color: #e65335;
     border-bottom: 2px solid #eeeeee;
     padding-bottom: 12px;
     margin-bottom: 25px;
 }
 
-/* Individual projects */
-body:has(main article) article {
+.projects-page article {
     background-color: #fafafa;
     border: 1px solid #dddddd;
     border-radius: 10px;
@@ -659,28 +556,27 @@ body:has(main article) article {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-body:has(main article) article:hover {
+.projects-page article:hover {
     transform: translateY(-5px);
     box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
 }
 
-body:has(main article) article h3 {
-    color: #333;
+.projects-page article h3 {
+    color: #333333;
     margin-bottom: 20px;
 }
 
-body:has(main article) article h4 {
+.projects-page article h4 {
     color: #e65335;
     margin-top: 20px;
 }
 
-/* Project images */
-body:has(main article) figure {
+.projects-page figure {
     text-align: center;
     margin: 20px 0;
 }
 
-body:has(main article) figure img {
+.projects-page figure img {
     width: 300px;
     max-width: 100%;
     height: auto;
@@ -690,35 +586,33 @@ body:has(main article) figure img {
     transition: transform 0.4s ease;
 }
 
-body:has(main article) figure img:hover {
+.projects-page figure img:hover {
     transform: scale(1.04);
 }
 
-body:has(main article) figcaption {
-    color: #777;
+.projects-page figcaption {
+    color: #777777;
     font-size: 14px;
     font-style: italic;
     margin-top: 10px;
 }
 
-/* Project descriptions and lists */
-body:has(main article) article p {
+.projects-page article p {
     line-height: 1.8;
-    color: #555;
+    color: #555555;
 }
 
-body:has(main article) ul,
-body:has(main article) ol {
+.projects-page ul,
+.projects-page ol {
     padding-left: 25px;
 }
 
-body:has(main article) li {
+.projects-page li {
     margin-bottom: 10px;
-    color: #555;
+    color: #555555;
 }
 
-/* Download link */
-body:has(main article) main section a {
+.projects-page main section a {
     display: inline-block;
     background-color: #e65335;
     color: white;
@@ -726,17 +620,15 @@ body:has(main article) main section a {
     padding: 12px 20px;
     border-radius: 6px;
     font-weight: bold;
-    transition: background-color 0.3s ease,
-                transform 0.3s ease;
+    transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
-body:has(main article) main section a:hover {
+.projects-page main section a:hover {
     background-color: #252525;
     transform: translateY(-3px);
 }
 
-/* Footer */
-body:has(main article) footer {
+.projects-page footer {
     background-color: #252525;
     color: white;
     text-align: center;
@@ -744,22 +636,18 @@ body:has(main article) footer {
     margin-top: 40px;
 }
 
-body:has(main article) footer p {
+.projects-page footer p {
     color: white;
 }
 
-body:has(main article) footer a {
+.projects-page footer a {
     color: #f15a38;
     text-decoration: none;
 }
 
-body:has(main article) footer a:hover {
+.projects-page footer a:hover {
     color: white;
 }
-
-/* =================================
-   ANIMATIONS
-================================= */
 
 @keyframes projectFadeIn {
     from {
@@ -781,85 +669,43 @@ body:has(main article) footer a:hover {
     }
 }
 
-/* Responsive design */
-@media (max-width: 768px) {
-    body:has(main article) main {
-        padding: 15px;
-    }
-
-    body:has(main article) main section {
-        padding: 20px;
-    }
-
-    body:has(main article) article {
-        padding: 18px;
-    }
-
-    body:has(main article) header h1 {
-        font-size: 32px;
-    }
-}
-
-@media (max-width: 480px) {
-    body:has(main article) header h1 {
-        font-size: 26px;
-    }
-
-    body:has(main article) nav a {
-        display: inline-block;
-        margin: 5px 2px;
-        font-size: 14px;
-    }
-
-    body:has(main article) main section {
-        padding: 15px;
-    }
-}
-
-/* =================================
-   MEDIA PAGE
-================================= */
-
-/* Header */
-body:has(audio) header {
+.media-page header {
     background: linear-gradient(135deg, #252525, #51413f);
     color: white;
     text-align: center;
     padding: 45px 20px;
 }
 
-body:has(audio) header h1 {
+.media-page header h1 {
     color: white;
     font-size: 40px;
     animation: mediaFadeIn 1.2s ease;
 }
 
-body:has(audio) header p {
+.media-page header p {
     color: #eeeeee;
     font-size: 18px;
 }
 
-/* Navigation */
-body:has(audio) nav {
-    background-color: #333;
+.media-page nav {
+    background-color: #333333;
     padding: 18px;
     margin-top: 25px;
     border-radius: 8px;
 }
 
-body:has(audio) nav a {
+.media-page nav a {
     color: white;
     text-decoration: none;
     font-weight: bold;
     transition: color 0.3s ease;
 }
 
-body:has(audio) nav a:hover {
+.media-page nav a:hover {
     color: #f15a38;
 }
 
-/* Main layout */
-body:has(audio) main {
+.media-page main {
     max-width: 1100px;
     margin: 40px auto;
     padding: 20px;
@@ -868,43 +714,39 @@ body:has(audio) main {
     gap: 25px;
 }
 
-/* Sections */
-body:has(audio) main section {
+.media-page main section {
     background-color: white;
     padding: 30px;
     border: 1px solid #e5e5e5;
     border-radius: 12px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
     animation: mediaSlideUp 0.9s ease;
-    transition: transform 0.3s ease,
-                box-shadow 0.3s ease;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-body:has(audio) main section:hover {
+.media-page main section:hover {
     transform: translateY(-5px);
     box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
 }
 
-body:has(audio) main section h2 {
+.media-page main section h2 {
     color: #e65335;
     border-bottom: 2px solid #eeeeee;
     padding-bottom: 12px;
     margin-bottom: 18px;
 }
 
-body:has(audio) main section p {
-    color: #555;
+.media-page main section p {
+    color: #555555;
     line-height: 1.8;
 }
 
-/* Audio player */
-body:has(audio) audio {
+.media-page audio {
     width: 100%;
     margin: 15px 0;
 }
 
-/* Video player */
-body:has(audio) video {
+.media-page video {
     display: block;
     width: 100%;
     max-width: 400px;
@@ -914,8 +756,7 @@ body:has(audio) video {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
-/* YouTube iframe */
-body:has(audio) iframe {
+.media-page iframe {
     display: block;
     width: 100%;
     max-width: 400px;
@@ -926,32 +767,29 @@ body:has(audio) iframe {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
-/* Lists */
-body:has(audio) ul {
+.media-page ul {
     padding-left: 25px;
 }
 
-body:has(audio) li {
+.media-page li {
     margin-bottom: 12px;
-    color: #555;
+    color: #555555;
     line-height: 1.6;
 }
 
-/* Links */
-body:has(audio) main a {
+.media-page main a {
     color: #e65335;
     font-weight: bold;
     text-decoration: none;
     transition: color 0.3s ease;
 }
 
-body:has(audio) main a:hover {
+.media-page main a:hover {
     color: #252525;
     text-decoration: underline;
 }
 
-/* Footer */
-body:has(audio) footer {
+.media-page footer {
     background-color: #252525;
     color: white;
     text-align: center;
@@ -959,22 +797,18 @@ body:has(audio) footer {
     margin-top: 40px;
 }
 
-body:has(audio) footer p {
+.media-page footer p {
     color: white;
 }
 
-body:has(audio) footer a {
+.media-page footer a {
     color: #f15a38;
     text-decoration: none;
 }
 
-body:has(audio) footer a:hover {
+.media-page footer a:hover {
     color: white;
 }
-
-/* =================================
-   ANIMATIONS
-================================= */
 
 @keyframes mediaFadeIn {
     from {
@@ -996,111 +830,56 @@ body:has(audio) footer a:hover {
     }
 }
 
-/* =================================
-   RESPONSIVE DESIGN
-================================= */
-
-@media (max-width: 768px) {
-    body:has(audio) main {
-        grid-template-columns: 1fr;
-        padding: 15px;
-    }
-
-    body:has(audio) main section {
-        padding: 20px;
-    }
-
-    body:has(audio) header h1 {
-        font-size: 32px;
-    }
-}
-
-@media (max-width: 480px) {
-    body:has(audio) header h1 {
-        font-size: 26px;
-    }
-
-    body:has(audio) nav a {
-        display: inline-block;
-        margin: 5px 2px;
-        font-size: 14px;
-    }
-
-    body:has(audio) main section {
-        padding: 15px;
-    }
-
-    body:has(audio) iframe {
-        height: 210px;
-    }
-}
-
-/* =================================
-   CONTACT PAGE
-================================= */
-
-/* Header */
-
-/* =================================
-   CONTACT PAGE
-================================= */
-
-/* Header - same background for all pages */
-header {
-   header {
+.contact-page header {
     background: linear-gradient(135deg, #252525, #51413f);
     color: white;
     text-align: center;
     padding: 45px 20px;
 }
 
-header h1 {
+.contact-page header h1 {
     color: white;
     font-size: 40px;
     animation: contactFadeIn 1.2s ease;
 }
 
-header p {
+.contact-page header p {
     color: #eeeeee;
 }
 
-/* Navigation */
-nav {
-    background-color: #333;
+.contact-page nav {
+    background-color: #333333;
     padding: 18px;
     margin-top: 25px;
     border-radius: 8px;
 }
 
-nav a {
+.contact-page nav a {
     color: white;
     text-decoration: none;
     font-weight: bold;
     transition: color 0.3s ease;
 }
 
-nav a:hover {
+.contact-page nav a:hover {
     color: #f15a38;
 }
 
-/* Contact information links */
-main section a {
+.contact-page main section a {
     color: #e65335;
     text-decoration: none;
 }
 
-main section a:hover {
+.contact-page main section a:hover {
     color: #252525;
     text-decoration: underline;
 }
 
-/* Form */
-form {
+.contact-page form {
     width: 100%;
 }
 
-/* Fieldsets */
-fieldset {
+.contact-page fieldset {
     border: 1px solid #dddddd;
     border-radius: 10px;
     padding: 22px;
@@ -1108,23 +887,23 @@ fieldset {
     background-color: #fafafa;
 }
 
-legend {
+.contact-page legend {
     color: #e65335;
     font-size: 18px;
     font-weight: bold;
     padding: 0 10px;
 }
 
-/* Labels */
-label {
+.contact-page label {
     display: inline-block;
-    color: #333;
+    color: #333333;
     font-weight: bold;
     margin-bottom: 7px;
 }
 
-/* Input fields */
-input, select, textarea {
+.contact-page input,
+.contact-page select,
+.contact-page textarea {
     padding: 12px;
     border: 1px solid #cccccc;
     border-radius: 6px;
@@ -1132,50 +911,44 @@ input, select, textarea {
     font-size: 15px;
 }
 
-/* Text fields */
-input[type="text"],
-input[type="email"],
-input[type="tel"],
-input[type="url"],
-input[type="date"],
-input[type="number"],
-select,
-textarea {
+.contact-page input[type="text"],
+.contact-page input[type="email"],
+.contact-page input[type="tel"],
+.contact-page input[type="url"],
+.contact-page input[type="date"],
+.contact-page input[type="number"],
+.contact-page select,
+.contact-page textarea {
     width: 100%;
     background-color: white;
 }
 
-/* Focus effect */
-input:focus,
-select:focus,
-textarea:focus {
+.contact-page input:focus,
+.contact-page select:focus,
+.contact-page textarea:focus {
     outline: none;
     border-color: #e65335;
     box-shadow: 0 0 6px rgba(230, 83, 53, 0.25);
 }
 
-/* Radio buttons and checkboxes */
-input[type="radio"],
-input[type="checkbox"] {
+.contact-page input[type="radio"],
+.contact-page input[type="checkbox"] {
     accent-color: #e65335;
     cursor: pointer;
 }
 
-/* Color input */
-input[type="color"] {
+.contact-page input[type="color"] {
     width: 65px;
     height: 40px;
     cursor: pointer;
 }
 
-/* Message area */
-textarea {
+.contact-page textarea {
     resize: vertical;
     min-height: 120px;
 }
 
-/* Buttons */
-button {
+.contact-page button {
     padding: 12px 22px;
     margin: 8px 8px 0 0;
     border: none;
@@ -1185,70 +958,130 @@ button {
     font-size: 15px;
     font-weight: bold;
     cursor: pointer;
-    transition: background-color 0.3s ease,
-                transform 0.3s ease;
+    transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
-button:hover {
+.contact-page button:hover {
     background-color: #252525;
     transform: translateY(-3px);
 }
 
-/* Reset button */
-button[type="reset"] {
+.contact-page button[type="reset"] {
     background-color: #777777;
 }
 
-button[type="reset"]:hover {
+.contact-page button[type="reset"]:hover {
     background-color: #444444;
 }
 
-/* Footer */
-footer {
+.contact-page footer {
     background-color: #252525;
     color: white;
     text-align: center;
     padding: 25px;
 }
 
-/* =================================
-   ANIMATIONS
-================================= */
+.contact-page footer p {
+    color: white;
+}
 
 @keyframes contactFadeIn {
     from {
         opacity: 0;
     }
-
     to {
         opacity: 1;
     }
 }
 
-/* =================================
-   RESPONSIVE DESIGN
-================================= */
+@media screen and (max-width: 768px) {
 
-@media (max-width: 768px) {
-    form {
-        width: 100%;
-    }
-
-    fieldset {
+    .home-page main,
+    .about-page main,
+    .skills-page main,
+    .media-page main {
+        grid-template-columns: 1fr;
+        margin: 20px auto;
         padding: 15px;
     }
 
-    header h1 {
+    .home-page header h1 {
         font-size: 32px;
+    }
+
+    .about-page header h1,
+    .skills-page header h1,
+    .projects-page header h1,
+    .media-page header h1,
+    .contact-page header h1 {
+        font-size: 32px;
+    }
+
+    .about-page header nav ul,
+    .skills-page header nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .skills-page table {
+        font-size: 12px;
+    }
+
+    .skills-page th,
+    .skills-page td {
+        padding: 8px;
+    }
+
+    .projects-page main {
+        padding: 15px;
+    }
+
+    .projects-page main section {
+        padding: 20px;
+    }
+
+    .projects-page article {
+        padding: 18px;
+    }
+
+    .media-page main section {
+        padding: 20px;
+    }
+
+    .contact-page form {
+        width: 100%;
+    }
+
+    .contact-page fieldset {
+        padding: 15px;
     }
 }
 
-@media (max-width: 480px) {
-    header h1 {
+@media screen and (max-width: 480px) {
+
+    .projects-page header h1,
+    .media-page header h1,
+    .contact-page header h1 {
         font-size: 26px;
     }
 
-    button {
+    .projects-page nav a,
+    .media-page nav a {
+        display: inline-block;
+        margin: 5px 2px;
+        font-size: 14px;
+    }
+
+    .projects-page main section,
+    .media-page main section {
+        padding: 15px;
+    }
+
+    .media-page iframe {
+        height: 210px;
+    }
+
+    .contact-page button {
         width: 100%;
         margin: 6px 0;
     }
